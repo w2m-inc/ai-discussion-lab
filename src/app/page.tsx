@@ -87,6 +87,9 @@ export default function Home() {
               <dt>⑤ 結果を確認</dt>
               <dd>合意した論点・未解決の論点・次回の議題をファシリテーターが整理して表示します。</dd>
             </dl>
+            <p className={styles.disclaimer}>
+              本アプリはClaude Codeの学習目的で作成した個人プロジェクトです。予告なく機能変更・公開停止・削除を行う場合があります。LLM APIの課金切れ等により、予告なく利用できなくなる場合があります。バグや誤動作が含まれる可能性があります。本アプリの利用により生じた損害について、開発者は一切の責任を負いません。
+            </p>
             <button className={styles.modalClose} onClick={() => setShowHelp(false)}>
               閉じる
             </button>

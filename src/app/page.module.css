@@ -77,6 +77,15 @@
   line-height: 1.6;
 }
 
+.disclaimer {
+  margin: 0 0 20px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.6;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
 .modalClose {
   display: block;
   margin-left: auto;
