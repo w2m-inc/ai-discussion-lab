@@ -24,7 +24,7 @@ export const MODELS: ModelOption[] = [
   { provider: "anthropic", id: "claude-sonnet-4-6", label: "Anthropic / Claude Sonnet 4.6" },
   // Google Gemini（先頭が最安）
   { provider: "google", id: "gemini-2.5-flash", label: "Google / Gemini 2.5 Flash（最安）" },
-  { provider: "google", id: "gemini-2.5-pro", label: "Google / Gemini 2.5 Pro" },
+  { provider: "google", id: "gemini-1.5-pro", label: "Google / Gemini 1.5 Pro" },
 ];
 
 /** 各社の最安モデルID（一覧の各プロバイダ先頭）。 */
