@@ -4,6 +4,91 @@
   padding: 32px 20px 80px;
 }
 
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 16px;
+}
+
+.titleRow .subtitle {
+  margin-bottom: 0;
+}
+
+.helpButton {
+  flex-shrink: 0;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.helpButton:hover {
+  background: var(--card);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px 32px;
+  max-width: 520px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modalTitle {
+  margin: 0 0 20px;
+  font-size: 1.2rem;
+}
+
+.helpList {
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.helpList dt {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.helpList dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.modalClose {
+  display: block;
+  margin-left: auto;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
 .title {
   font-size: 1.6rem;
   margin: 0 0 4px;
@@ -11,7 +96,7 @@
 
 .subtitle {
   color: var(--muted);
-  margin: 0 0 28px;
+  margin: 0;
   font-size: 0.95rem;
 }
 
