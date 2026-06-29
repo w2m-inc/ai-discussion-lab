@@ -41,15 +41,17 @@ function createChat(modelId: string, maxTokens: number): BaseChatModel {
       return new ChatOpenAI({ model: modelId, apiKey, maxTokens });
     case "anthropic":
       return new ChatAnthropic({ model: modelId, apiKey, maxTokens });
-    case "google":
+    case "google": {
+      // gemini-2.5-pro はthinking必須のためthinkingBudget:0が使えない。
+      const disableThinking = !modelId.includes("pro");
       return new ChatGoogleGenerativeAI({
         model: modelId,
         apiKey,
         maxOutputTokens: maxTokens,
-        // JSON形式を強制。thinkingBudget:0で思考トークンを無効化しパース失敗を防ぐ。
         json: true,
-        thinkingConfig: { thinkingBudget: 0 },
+        ...(disableThinking ? { thinkingConfig: { thinkingBudget: 0 } } : {}),
       });
+    }
   }
 }
 
