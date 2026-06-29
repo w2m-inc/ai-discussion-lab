@@ -1,4 +1,4 @@
-# AI Discussion Lab
+# AI Discussion Lab 🧪
 
 複数のLLM（AI）が同じテーマについて議論し、その過程をファシリテーターAIが
 整理・可視化するWebアプリです。目的は1つの結論を出すことではなく、
