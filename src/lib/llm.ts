@@ -55,11 +55,16 @@ function createChat(modelId: string, maxTokens: number): BaseChatModel {
   }
 }
 
-/** LangChainのcontent（string | パーツ配列）からテキストを取り出す。 */
+/** LangChainのcontent（string | パーツ配列）からテキストを取り出す。
+ *  Gemini 2.5 Pro のように思考(thought)パーツが混在する場合は除外する。 */
 function contentToText(content: MessageContent): string {
   if (typeof content === "string") return content;
   return content
-    .map((part) => (typeof part === "string" ? part : "text" in part ? part.text : ""))
+    .map((part) => {
+      if (typeof part === "string") return part;
+      if ("thought" in part && part.thought) return "";
+      return "text" in part ? (part.text as string) : "";
+    })
     .join("");
 }
 
