@@ -74,6 +74,10 @@ npm run build
    - `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` / `GOOGLE_API_KEY`
 4. デプロイを実行します。
 
+### Google Gemini モデルについて
+
+現在 Google は `gemini-2.5-flash` のみ選択可能です。`gemini-2.5-pro` は thinking（推論）モードが必須ですが、LangChain.js 経由で呼び出すと thinking トークンがフィルターされてレスポンスが空になる問題があるため、現時点では対応していません。
+
 ### タイムアウトに関する注意
 
 5ラウンド＋整理で最大16回のLLM呼び出しを行います（ラウンド内は並列実行）。
