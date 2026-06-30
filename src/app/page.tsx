@@ -103,7 +103,7 @@ export default function Home() {
           className={styles.textarea}
           value={theme}
           onChange={(e) => setTheme(e.target.value)}
-          placeholder="例: 子供にTVゲームを買うべきか？"
+          placeholder="例: 子どもにゲームを買うべきか？"
         />
       </div>
 
