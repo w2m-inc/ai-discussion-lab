@@ -37,6 +37,9 @@ yarn-error.log*
 # local design/notes folder
 /設計/
 
+# Claude Code settings
+.claude/
+
 # vercel
 .vercel
 
